@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" class="antialiased">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Котельные Системы Инжиниринг - Sana</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Newsreader', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            black: '#0A0A0A',
+                            gray: '#B3B3B3',
+                            light: '#F5F5F5',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes scaleIn {
+            from { opacity: 0; transform: scale(0.97); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .animate-fade-in-up {
+            opacity: 0;
+            animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        .animate-fade-in {
+            opacity: 0;
+            animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        .animate-scale-in {
+            opacity: 0;
+            animation: scaleIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .delay-0 { animation-delay: 0ms; }
+        .delay-100 { animation-delay: 100ms; }
+        .delay-200 { animation-delay: 200ms; }
+        .delay-300 { animation-delay: 300ms; }
+        .delay-400 { animation-delay: 400ms; }
+
+        .text-balance { text-wrap: balance; }
+        .text-pretty { text-wrap: pretty; }
+
+        @media (prefers-reduced-motion: reduce) {
+            .animate-fade-in-up, .animate-fade-in, .animate-scale-in {
+                animation: none;
+                opacity: 1;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body class="bg-white text-brand-black font-sans selection:bg-brand-black selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="w-full px-6 md:px-10 py-6 flex items-center justify-between animate-fade-in delay-0 relative z-50">
+        <div class="flex items-center gap-12">
+            <!-- Logo -->
+            <a href="#" class="font-serif text-[28px] tracking-tight flex items-start text-brand-black leading-none">
+                Sana<span class="font-sans text-[10px] leading-none mt-1 ml-[2px]">™</span>
+            </a>
+
+            <!-- Desktop Links (Left) -->
+            <div class="hidden lg:flex items-center gap-8 text-[14px] font-medium text-brand-black">
+                <a href="#" class="flex items-center gap-1.5 hover:opacity-70 transition-opacity group">
+                    Products 
+                    <svg class="w-2.5 h-2.5 text-gray-400 group-hover:text-gray-600 transition-colors mt-[2px]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                </a>
+                <a href="#" class="flex items-center gap-1.5 hover:opacity-70 transition-opacity group">
+                    Capabilities 
+                    <svg class="w-2.5 h-2.5 text-gray-400 group-hover:text-gray-600 transition-colors mt-[2px]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                </a>
+                <a href="#" class="flex items-center gap-1.5 hover:opacity-70 transition-opacity group">
+                    Solutions 
+                    <svg class="w-2.5 h-2.5 text-gray-400 group-hover:text-gray-600 transition-colors mt-[2px]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                </a>
+                <a href="#" class="flex items-center gap-1.5 hover:opacity-70 transition-opacity group">
+                    Resources 
+                    <svg class="w-2.5 h-2.5 text-gray-400 group-hover:text-gray-600 transition-colors mt-[2px]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                </a>
+                <a href="#" class="flex items-center gap-1.5 hover:opacity-70 transition-opacity group">
+                    Customer stories 
+                    <svg class="w-2.5 h-2.5 text-gray-400 group-hover:text-gray-600 transition-colors mt-[2px]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                </a>
+                <a href="#" class="hover:opacity-70 transition-opacity">Pricing</a>
+            </div>
+        </div>
+
+        <!-- Desktop Links & CTA (Right) -->
+        <div class="hidden lg:flex items-center gap-8 text-[14px] font-medium text-brand-black">
+            <a href="#" class="hover:opacity-70 transition-opacity">Mission</a>
+            <a href="#" class="hover:opacity-70 transition-opacity">Careers</a>
+            <a href="#" class="bg-brand-black text-white px-5 py-2.5 rounded-full text-[14px] hover:opacity-90 transition-all duration-200 active:scale-97">Get Engineering Quote</a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button class="lg:hidden p-2 text-brand-black">
+            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+        </button>
+    </nav>
+
+    <main class="w-full">
+        <!-- Hero Content Container -->
+        <div class="max-w-[1440px] mx-auto px-6 md:px-10 pt-12 md:pt-20 lg:pt-24">
+            
+            <!-- Headings -->
+            <div class="max-w-7xl">
+                <h1 class="font-serif text-[64px] md:text-[96px] lg:text-[120px] leading-[0.9] tracking-[-0.04em] text-brand-black animate-fade-in-up delay-100 text-balance">Turn-Key Industrial Heating and Steam Boiler Systems</h1>
+                <h2 class="font-serif text-[64px] md:text-[96px] lg:text-[120px] leading-[0.9] tracking-[-0.04em] text-brand-gray animate-fade-in-up delay-200 text-balance mt-2">Complete design, manufacturing, and regulatory compliance for thermal energy infrastructure from 200 kW to 200 MW capacity.</h2>
+            </div>
+
+            <!-- Action Row (Buttons & Paragraph) -->
+            <div class="mt-20 md:mt-32 flex flex-col lg:flex-row justify-between items-start gap-10 lg:gap-20">
+                
+                <!-- Buttons -->
+                <div class="flex flex-wrap items-center gap-3 md:gap-4 animate-fade-in-up delay-300">
+                    <a href="#" class="bg-brand-black text-white px-6 py-3 rounded-full text-[14px] font-medium hover:opacity-90 transition-all duration-200 active:scale-97">
+                        Book an intro
+                    </a>
+                    <a href="#" class="bg-brand-light text-brand-black px-6 py-3 rounded-full text-[14px] font-medium hover:bg-[#E5E5E5] transition-all duration-200 active:scale-97">
+                        Find your plan
+                    </a>
+                </div>
+
+                <!-- Paragraph -->
+                <p class="max-w-[460px] text-[18px] md:text-[20px] leading-[1.4] text-brand-black animate-fade-in-up delay-300 text-pretty">
+                    Win rates don't rise on grit alone. Sana is the only learning platform with built-in AI coaching so you can train your reps continuously at scale.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Hero Image -->
+        <div class="max-w-[1440px] mx-auto px-6 md:px-10 mt-16 md:mt-24 pb-20 md:pb-32">
+            <div class="w-full aspect-[4/3] md:aspect-[16/9] lg:aspect-[2.4/1] rounded-[24px] md:rounded-[32px] overflow-hidden bg-[#EAE8E4] animate-scale-in delay-400 relative">
+                <img 
+                    src="https://imolwncbqxugevwmleed.supabase.co/storage/v1/object/public/public-assets/hero-images/e35319a4-3646-45e6-bda6-6a87871f61f4/hero-3-img-0-1773999249625.png" 
+                    alt="Person holding a smartphone displaying the Sana app interface with AI coaching chat" 
+                    class="w-full h-full object-cover object-center"
+                >
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
